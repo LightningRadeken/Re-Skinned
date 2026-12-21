@@ -1,0 +1,5 @@
+[
+  { "name": "Slime", "model": "🟢", "hp": 25, "attack": 6, "xp": 20 },
+  { "name": "Goblin", "model": "👺", "hp": 40, "attack": 9, "xp": 30 },
+  { "name": "Ogre", "model": "👹", "hp": 60, "attack": 12, "xp": 45 }
+]

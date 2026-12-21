@@ -1,0 +1,6 @@
+[
+  { "id": "knight", "name": "Knight", "model": "🛡️", "hp": 60, "energy": 3,
+    "deck": ["strike", "strike", "defend", "defend", "defend"] },
+  { "id": "mage", "name": "Mage", "model": "🧙", "hp": 40, "energy": 4,
+    "deck": ["strike", "strike", "strike", "bash", "defend"] }
+]

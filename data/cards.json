@@ -1,0 +1,7 @@
+{
+  "strike": { "name": "Strike", "cost": 1, "damage": 6 },
+  "defend": { "name": "Defend", "cost": 1, "block": 5 },
+  "bash":   { "name": "Bash", "cost": 2, "damage": 10 },
+  "guard":  { "name": "Iron Guard", "cost": 2, "block": 12 },
+  "slam":   { "name": "Slam", "cost": 3, "damage": 18 }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Re-Skinned</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu">
+        <h1>Re-Skinned</h1>
+        <button id ="start">Start game</button>
+    </div>
+    <div id="select" hidden>
+        <div id="roster"></div>
+        <div id="details">
+            <div id="model"></div>
+            <h2 id="name">Pick a character</h2>
+            <p id="stats"></p>
+            <button id="confirm" disabled>Choose</button>
+        </div>
+    </div>
+
+    <div id="battle" hidden>
+        <p id="info"></p>
+        <p id="enemy"></p>
+        <p id="player"></p>
+        <div id="hand"></div>
+        <button id="end">End turn</button>
+    </div>
+
+    <div id="reward" hidden>
+        <h2 id="result"></h2>
+        <div id="choices"></div>
+        <button id="skip">Skip card</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
